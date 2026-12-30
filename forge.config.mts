@@ -11,7 +11,7 @@ import path from "node:path";
 
 const config: ForgeConfig = {
   packagerConfig: {
-    executableName: "youtube-music-desktop-app",
+    executableName: "ytm-vinilo",
     icon: "src/assets/icons/ytmd",
     extraResource: [
       "src/assets/icons/tray.ico",

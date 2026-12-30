@@ -1,4 +1,4 @@
-import { app, net, protocol } from "electron";
+import { net, protocol } from "electron";
 import Service from "../service";
 import log from "electron-log";
 import YTMViewManager from "../ytmviewmanager";
@@ -35,19 +35,7 @@ export default class ProtocolManager extends Service {
     // Create a handler for the in app ytmd-app protocol
     protocol.handle("ytmd-app", this.handleYTMDAppProtocol.bind(this));
 
-    // Register a `ytmd` protocol into the system to allow opening songs inside YTMD
-    // This will register the protocol in development, this is intentional and should stay this way for development purposes
-    if (!app.isDefaultProtocolClient("ytmd")) {
-      if (process.defaultApp) {
-        if (process.argv.length >= 2) {
-          log.info("Application set as default protcol client for 'ytmd'");
-          app.setAsDefaultProtocolClient("ytmd", process.execPath, [path.resolve(process.argv[1])]);
-        }
-      } else {
-        log.info("Application set as default protcol client for 'ytmd'");
-        app.setAsDefaultProtocolClient("ytmd", process.execPath);
-      }
-    }
+    // YTM Vinilo: no se registra el protocolo `ytmd`, para que los enlaces sigan abriendo la aplicacion oficial instalada
 
     log.info("ProtocolManager initialized");
   }

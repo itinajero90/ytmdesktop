@@ -6,6 +6,8 @@ import { DependencyConstructor, Paths, ValueAtPath } from "~shared/types";
 import Service from "../service";
 import AppWindowManager from "../windowmanager";
 
+declare const YTM_VINILO_CSS: string;
+
 export default class ConfigStore extends Service {
   public static override readonly dependencies: DependencyConstructor<Service>[] = [AppWindowManager];
 
@@ -36,8 +38,8 @@ export default class ConfigStore extends Service {
         },
         appearance: {
           alwaysShowVolumeSlider: false,
-          customCSSEnabled: false,
-          customCSSPath: null,
+          customCSSEnabled: true,
+          customCSSPath: YTM_VINILO_CSS,
           zoom: 100,
           trayIconStyle: TrayIconStyle.Auto
         },

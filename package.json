@@ -1,6 +1,6 @@
 {
-  "name": "youtube-music-desktop-app",
-  "productName": "YouTube Music Desktop App",
+  "name": "ytm-vinilo",
+  "productName": "YTM Vinilo",
   "version": "2.1.0",
   "private": true,
   "description": "An unofficial cross platform desktop app for YouTube Music",
@@ -25,7 +25,7 @@
   "peerDependencies": {
     "electron-winstaller": "^5.4.0"
   },
-  "packageManager": "pnpm@12.8.1+sha512.f64ba907507f5ceafe06c8d38e6052d0179444580ec1279ddd5bfc11cb48aa8a2644b66598e07e761da84872a9fc57d5f902b87fa49d024198d558612aabbe45",
+  "packageManager": "pnpm@12.19.0+sha512.87327b6619853205834e4be59ba3a231e303d9f5e435912ede3312b7539b79af890942f6513b05a4690745666888045c09b33fc420c2cd2d3bd95c01ba21dbeb",
   "devDependencies": {
     "@electron-forge/cli": "^8.0.1",
     "@electron-forge/maker-deb": "^8.0.1",
@@ -44,7 +44,7 @@
     "oxfmt": "^0.41.0",
     "oxlint": "^1.89.0",
     "typescript": "^6.0.3",
-    "vite": "^8.3.5"
+    "vite": "^8.3.7"
   },
   "dependencies": {
     "@fastify/cors": "^11.3.1",
